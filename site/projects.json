@@ -1,12 +1,11 @@
 [
   {
-    "name": "Multiplayer-QHD-Game",
+    "name": "QHD",
     "short": "QHD",
-    "url": "https://github.com/Prithvi8706/Multiplayer-QHD-Game",
-    "description": "Multiplayer quantum games, equilibrium analysis and recorded IBM Heron experiments.",
+    "description": "Private project.",
     "stars": 1,
     "shape": "dice",
-    "private": false
+    "private": true
   },
   {
     "name": "Fully-Quantum-Native-QCNN",
@@ -18,22 +17,20 @@
     "private": false
   },
   {
-    "name": "Real-Time-Ionospheric-Geolocation",
+    "name": "DRDO",
     "short": "DRDO",
-    "url": "https://github.com/Prithvi8706/Real-Time-Ionospheric-Geolocation",
-    "description": "HF signal geolocation using ionospheric models and Gaussian-process corrections.",
+    "description": "Private project.",
     "stars": 1,
     "shape": "signal",
-    "private": false
+    "private": true
   },
   {
-    "name": "quantum_option_pricing",
+    "name": "QOP",
     "short": "QOP",
-    "url": "https://github.com/Prithvi8706/quantum_option_pricing",
-    "description": "Encoding comparisons for Asian-basket option pricing, with reproducible logical-resource evidence and a manuscript draft.",
+    "description": "Private project.",
     "stars": 1,
     "shape": "coin",
-    "private": false
+    "private": true
   },
   {
     "name": "RemitProof",
