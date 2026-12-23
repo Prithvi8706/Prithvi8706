@@ -8,30 +8,30 @@
 
 <div align="center">
   <a href="#gh-dark-mode-only"><picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 352px)" srcset=".github/assets/cards-dark-240-still-5029caf86d62.webp#gh-dark-mode-only" />
-    <source media="(max-width: 352px)" type="image/avif" srcset=".github/assets/cards-dark-240-9169a2ca2129.avif#gh-dark-mode-only" />
-    <source media="(max-width: 352px)" srcset=".github/assets/cards-dark-240-still-5029caf86d62.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 353px) and (max-width: 374px)" srcset=".github/assets/cards-dark-296-still-dcbe146c9ac4.webp#gh-dark-mode-only" />
-    <source media="(min-width: 353px) and (max-width: 374px)" type="image/avif" srcset=".github/assets/cards-dark-296-23f08562e742.avif#gh-dark-mode-only" />
-    <source media="(min-width: 353px) and (max-width: 374px)" srcset=".github/assets/cards-dark-296-still-dcbe146c9ac4.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 375px) and (max-width: 402px)" srcset=".github/assets/cards-dark-320-still-b008a40fba9f.webp#gh-dark-mode-only" />
-    <source media="(min-width: 375px) and (max-width: 402px)" type="image/avif" srcset=".github/assets/cards-dark-320-fb9fbbcd6cb7.avif#gh-dark-mode-only" />
-    <source media="(min-width: 375px) and (max-width: 402px)" srcset=".github/assets/cards-dark-320-still-b008a40fba9f.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 403px) and (max-width: 482px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 770px)" srcset=".github/assets/cards-dark-400-still-4c3544963fc0.webp#gh-dark-mode-only" />
-    <source media="(min-width: 403px) and (max-width: 482px), (min-width: 768px) and (max-width: 770px)" type="image/avif" srcset=".github/assets/cards-dark-400-54530b8149d0.avif#gh-dark-mode-only" />
-    <source media="(min-width: 403px) and (max-width: 482px), (min-width: 768px) and (max-width: 770px)" srcset=".github/assets/cards-dark-400-still-4c3544963fc0.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 483px) and (max-width: 562px), (prefers-reduced-motion: reduce) and (min-width: 771px) and (max-width: 850px)" srcset=".github/assets/cards-dark-480-still-e92b31be7d5c.webp#gh-dark-mode-only" />
-    <source media="(min-width: 483px) and (max-width: 562px), (min-width: 771px) and (max-width: 850px)" type="image/avif" srcset=".github/assets/cards-dark-480-fc870e68ce48.avif#gh-dark-mode-only" />
-    <source media="(min-width: 483px) and (max-width: 562px), (min-width: 771px) and (max-width: 850px)" srcset=".github/assets/cards-dark-480-still-e92b31be7d5c.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 563px) and (max-width: 682px), (prefers-reduced-motion: reduce) and (min-width: 851px) and (max-width: 1023px)" srcset=".github/assets/cards-dark-600-still-e586ed739381.webp#gh-dark-mode-only" />
-    <source media="(min-width: 563px) and (max-width: 682px), (min-width: 851px) and (max-width: 1023px)" type="image/avif" srcset=".github/assets/cards-dark-600-fbfff5b58d70.avif#gh-dark-mode-only" />
-    <source media="(min-width: 563px) and (max-width: 682px), (min-width: 851px) and (max-width: 1023px)" srcset=".github/assets/cards-dark-600-still-e586ed739381.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 683px) and (max-width: 767px), (prefers-reduced-motion: reduce) and (min-width: 1024px) and (max-width: 1154px)" srcset=".github/assets/cards-dark-720-still-95383ecfbafd.webp#gh-dark-mode-only" />
-    <source media="(min-width: 683px) and (max-width: 767px), (min-width: 1024px) and (max-width: 1154px)" type="image/avif" srcset=".github/assets/cards-dark-720-59e1ac1826f7.avif#gh-dark-mode-only" />
-    <source media="(min-width: 683px) and (max-width: 767px), (min-width: 1024px) and (max-width: 1154px)" srcset=".github/assets/cards-dark-720-still-95383ecfbafd.webp#gh-dark-mode-only" />
-    <source media="(prefers-reduced-motion: reduce) and (min-width: 1155px)" srcset=".github/assets/cards-dark-860-still-a93e54405498.webp#gh-dark-mode-only" />
-    <source media="(min-width: 1155px)" type="image/avif" srcset=".github/assets/cards-dark-860-b4ef0e5594ca.avif#gh-dark-mode-only" />
-    <img src=".github/assets/cards-dark-860-still-a93e54405498.webp#gh-dark-mode-only" width="860" alt="Prithvi Raghu: I research quantum computing and 6G positioning, and I’m building RemitProof. Open to research collaborations. FQCNN: a fully quantum image classifier with a single measurement (Co-author; my part: evaluation, theory analysis, figures and text). QHD: Quantum Hawk–Dove games, tested on IBM hardware (First author; my part: theory, circuit code, IBM runs, manuscript). RemitProof: checks AI payment matches against the evidence (Razorpay AI Buildathon; my part: built the verifier, benchmark and demo). Ionospheric 6G: satellite positioning in ionospheric storms (First author · in progress; my part: study protocol, storm tests, manuscript). Option pricing: how fast quantum hardware must be to beat classical (First author · in progress; my part: research question, core circuit, result review)." />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 352px)" srcset=".github/assets/cards-dark-240-still-711ef51c9e93.webp#gh-dark-mode-only" />
+    <source media="(max-width: 352px)" type="image/avif" srcset=".github/assets/cards-dark-240-7dac4310b182.avif#gh-dark-mode-only" />
+    <source media="(max-width: 352px)" srcset=".github/assets/cards-dark-240-still-711ef51c9e93.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 353px) and (max-width: 374px)" srcset=".github/assets/cards-dark-296-still-47ffc64df9f4.webp#gh-dark-mode-only" />
+    <source media="(min-width: 353px) and (max-width: 374px)" type="image/avif" srcset=".github/assets/cards-dark-296-16f7f6b92c35.avif#gh-dark-mode-only" />
+    <source media="(min-width: 353px) and (max-width: 374px)" srcset=".github/assets/cards-dark-296-still-47ffc64df9f4.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 375px) and (max-width: 402px)" srcset=".github/assets/cards-dark-320-still-264cdef9b8a2.webp#gh-dark-mode-only" />
+    <source media="(min-width: 375px) and (max-width: 402px)" type="image/avif" srcset=".github/assets/cards-dark-320-ff4b124e8491.avif#gh-dark-mode-only" />
+    <source media="(min-width: 375px) and (max-width: 402px)" srcset=".github/assets/cards-dark-320-still-264cdef9b8a2.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 403px) and (max-width: 482px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 770px)" srcset=".github/assets/cards-dark-400-still-b8de2205ff3c.webp#gh-dark-mode-only" />
+    <source media="(min-width: 403px) and (max-width: 482px), (min-width: 768px) and (max-width: 770px)" type="image/avif" srcset=".github/assets/cards-dark-400-23112012aee2.avif#gh-dark-mode-only" />
+    <source media="(min-width: 403px) and (max-width: 482px), (min-width: 768px) and (max-width: 770px)" srcset=".github/assets/cards-dark-400-still-b8de2205ff3c.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 483px) and (max-width: 562px), (prefers-reduced-motion: reduce) and (min-width: 771px) and (max-width: 850px)" srcset=".github/assets/cards-dark-480-still-518b6487ea11.webp#gh-dark-mode-only" />
+    <source media="(min-width: 483px) and (max-width: 562px), (min-width: 771px) and (max-width: 850px)" type="image/avif" srcset=".github/assets/cards-dark-480-d6aaaf3e30f8.avif#gh-dark-mode-only" />
+    <source media="(min-width: 483px) and (max-width: 562px), (min-width: 771px) and (max-width: 850px)" srcset=".github/assets/cards-dark-480-still-518b6487ea11.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 563px) and (max-width: 682px), (prefers-reduced-motion: reduce) and (min-width: 851px) and (max-width: 1023px)" srcset=".github/assets/cards-dark-600-still-23f9d88c44ba.webp#gh-dark-mode-only" />
+    <source media="(min-width: 563px) and (max-width: 682px), (min-width: 851px) and (max-width: 1023px)" type="image/avif" srcset=".github/assets/cards-dark-600-649edbf5d17c.avif#gh-dark-mode-only" />
+    <source media="(min-width: 563px) and (max-width: 682px), (min-width: 851px) and (max-width: 1023px)" srcset=".github/assets/cards-dark-600-still-23f9d88c44ba.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 683px) and (max-width: 767px), (prefers-reduced-motion: reduce) and (min-width: 1024px) and (max-width: 1154px)" srcset=".github/assets/cards-dark-720-still-7d285efaf75e.webp#gh-dark-mode-only" />
+    <source media="(min-width: 683px) and (max-width: 767px), (min-width: 1024px) and (max-width: 1154px)" type="image/avif" srcset=".github/assets/cards-dark-720-4e692801ea24.avif#gh-dark-mode-only" />
+    <source media="(min-width: 683px) and (max-width: 767px), (min-width: 1024px) and (max-width: 1154px)" srcset=".github/assets/cards-dark-720-still-7d285efaf75e.webp#gh-dark-mode-only" />
+    <source media="(prefers-reduced-motion: reduce) and (min-width: 1155px)" srcset=".github/assets/cards-dark-860-still-dc107282985d.webp#gh-dark-mode-only" />
+    <source media="(min-width: 1155px)" type="image/avif" srcset=".github/assets/cards-dark-860-c80751f9d9ac.avif#gh-dark-mode-only" />
+    <img src=".github/assets/cards-dark-860-still-dc107282985d.webp#gh-dark-mode-only" width="860" alt="Prithvi Raghu: I research quantum computing and 6G positioning, and I’m building RemitProof. Open to research collaborations. FQCNN: a fully quantum image classifier with a single measurement (Co-author; my part: evaluation, theory analysis, figures and text). QHD: Quantum Hawk–Dove games, tested on IBM hardware (First author; my part: theory, circuit code, IBM runs, manuscript). RemitProof: checks AI payment matches against the evidence (Razorpay AI Buildathon; my part: built the verifier, benchmark and demo). Ionospheric 6G: satellite positioning in ionospheric storms (First author · in progress; my part: study protocol, storm tests, manuscript). Option pricing: how fast quantum hardware must be to beat classical (First author · in progress; my part: research question, core circuit, result review)." />
   </picture></a>
   <a href="#gh-light-mode-only"><picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 352px)" srcset=".github/assets/cards-light-240-still-ae5f5ede2163.webp#gh-light-mode-only" />
