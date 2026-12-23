@@ -1,0 +1,8 @@
+Copyright © 2026 Prithvi Raghu. All rights reserved.
+
+This covers Prithvi Raghu's own artwork, animation, designs, writing and code in
+this repository. You may view it and link to it here. Copying, changing or reusing
+it anywhere else needs written permission, apart from what GitHub's terms allow.
+
+It does not cover work that belongs to others. Those parts stay with their owners
+and under their own licences: see site/credits.txt and site/THIRD_PARTY_LICENSES.txt.
